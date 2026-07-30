@@ -1,31 +1,44 @@
-# power-BI-course- basic -notes
-This is about what I learnt in power BI course
-PRAGMATIC WORKS CHANNEL 
-------------------------
-first we will access the data from the different sources like excel , sql,etc  and next step will be  data clensing will be done by power query and next step would be data modeling and next step would be exploring data ( In this we will see quick question and answers and it would be done by the dragging the views or by using the power query editor or views and next step would be data visualization where we build reports and dashboards and visualizations and then  we will publish the reports 
- FIRST PHASE------{Get data and transforn data both called data discovery /data ingestion /connecting data/ data clensing } 
-SECOND PHASE--------{next we will see Table view and Model view/ DAX query view /TMDL view ----These buttons we can find it on left side of our page under ribbon button}  This phase is called DATA MODELING in this pahse we will create replationships and create Hirarcies and DAX calculations 
-DAX----Data analysis eXPression we will use to do some caluculation 
-THIRD PAHSE ------{ we will use report view and build/visualization to do data visualization here we can do use visuals and build report pages 
-NOTE: Reports have multiple pages 
-PAHSE FOUR-----{ Publish /Data sharing phase . We will share the data to the power BI service from there we will share the data and we will also add the data security and we can also do data scedule refresh 
-PHASE FIVE---{ This the AI phase /copilot phase 
-Exaple::::: We are taking one exaple from the browser 
-fdic.gov--search for failed banks in search bar then --select the first one then you can see the data --you can see the csv file under the data on right down corner  just right click and copy the address -- come to the power bi desktop---load data--select WEB--then copy the address and select anonymous and connect then you can see the data .  
-then we will change the data by selecting on top row drop down and select the last one for windows .
-LOAD ----immediatly load the results into the model 
-TRANSFORM DATA :  it lauches powerquery editor to perform data cleansing steps before it load. 
-TO remove the columns in the power query editor ---go to home- choose columns-choose colums-ten uncheck the columns then it will be removed from the table 
-If you want to put that column again then you can go to applied steps (right side of the page ) then you can see the option to put that column back again .
-ADD column --column from the example --from all columns( To add the column to the table )
-How to close the power query editor window -----Home--close and apply--close and apply (this means we are closing the power query editor window and applying this data model )
-DATE table
------------
-Why do you need a date table?
--Compare special data value . For example : holidays, weekends,weekdays,
--Fiscal calenders
--Time intelligence DAX function(period over period, YTD, MTD,QTD,etc.
-How do you create a date table?
--import the date table from data source
--create a date table inside power query(M query)
--Design a date table using DAX (Data analysis eXpression)
+# Power BI Course Notes 📊
+
+A comprehensive guide and set of notes based on my learning journey through the **Pragmatic Works** Power BI course. This repository documents the end-to-end Power BI workflow, from data ingestion to AI integration.
+
+## 🚀 The Power BI Lifecycle
+
+### Phase 1: Data Discovery & Ingestion
+*Also known as: Data Cleansing / Data Connectivity*
+- **Connect:** Access data from various sources (Excel, SQL, Web, etc.).
+- **Transform:** Perform data cleansing using **Power Query**.
+- **Example (Web Ingestion):** 
+  - Source: [fdic.gov](https://www.fdic.gov) (Failed Bank List).
+  - Method: Copy CSV link -> Power BI Desktop -> Get Data -> Web -> Paste URL.
+
+### Phase 2: Data Modeling
+Located on the left sidebar under the ribbon (Table View, Model View, DAX Query View).
+- **Tasks:** Create relationships, manage hierarchies, and write calculations.
+- **DAX:** Use *Data Analysis Expressions* for advanced business logic and calculations.
+
+### Phase 3: Data Visualization
+- **Report View:** Build interactive pages using various visuals and charts.
+- **Note:** Reports typically consist of multiple pages to tell a full story.
+
+### Phase 4: Publishing & Sharing
+- **Power BI Service:** Publish reports to the cloud for collaboration.
+- **Security & Refresh:** Implement Row-Level Security (RLS) and set up Scheduled Refreshes.
+
+### Phase 5: AI & Copilot
+- Explore the latest AI features and Copilot integration within Power BI to gain automated insights.
+
+---
+
+## 🛠 Power Query Tips
+- **Load vs. Transform:** 
+  - `Load`: Imports data directly into the model.
+  - `Transform`: Opens the Power Query Editor for cleansing.
+- **Column Management:** 
+  - Remove columns via `Home > Choose Columns`. 
+  - **Undo:** Remove the step from the *Applied Steps* pane on the right.
+- **Custom Columns:** Use `Add Column > Column from Examples` to quickly create new data points.
+- **Finalizing:** Always use `Home > Close & Apply` to save your transformations.
+
+---
+*Notes based on the Power BI course by Pragmatic Works.*
